@@ -1,6 +1,7 @@
+python-telegram-bot==13.7
+urllib3<2.0
+pandas-ta==0.4.71b0
 fastapi
 uvicorn
-python-telegram-bot==13.7
 requests
 python-dotenv
-pandas-ta==0.4.71b0
