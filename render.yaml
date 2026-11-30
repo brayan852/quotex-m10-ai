@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: quotex-m10-ai
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: TELEGRAM_TOKEN
+        sync: false
+      - key: TWELVE_DATA_API_KEY
+        value: demo
+      - key: TIMEZONE
+        value: America/Santo_Domingo
