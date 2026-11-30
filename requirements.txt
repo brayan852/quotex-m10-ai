@@ -4,5 +4,6 @@ python-telegram-bot==13.7
 urllib3<2.0
 requests
 python-dotenv
-pandas-ta==0.4.71b0
+pandas-ta
 setuptools
+apscheduler
