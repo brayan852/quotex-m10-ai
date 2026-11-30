@@ -1,8 +1,6 @@
-pandas==2.2.3
-numpy==1.26.4
-pandas-ta==0.4.71b0
-fastapi==0.115.0
-uvicorn==0.32.0
+fastapi
+uvicorn
 python-telegram-bot==13.7
-requests==2.32.3
-python-dotenv==1.0.1
+requests
+python-dotenv
+pandas-ta==0.4.71b0
